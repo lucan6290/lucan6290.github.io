@@ -14,6 +14,12 @@
               <strong>小灿同学啊</strong>
               <span>作者</span>
             </div>
+            <a
+              class="repo-star"
+              href="https://github.com/lucan6290/lucan6290.github.io"
+              target="_blank"
+              rel="noopener noreferrer"
+            >☆ 在 GitHub 点 Star</a>
           </div>
           <div class="meta">
             <span class="meta-item" tabindex="0" aria-describedby="reading-time-tip">
@@ -124,11 +130,24 @@ function formatDate(iso: string) {
 }
 .article-header { margin-bottom: 24px; padding-bottom: 18px; border-bottom: 1px solid var(--site-border); }
 .article-header h1 { max-width: 100%; margin-bottom: 18px; color: var(--site-reading-heading); font-size: clamp(1.95rem, 3.2vw, 2.5rem); line-height: 1.32; letter-spacing: -.025em; }
-.byline { display: flex; align-items: center; gap: 11px; margin-bottom: 12px; }
+.byline { display: flex; flex-wrap: wrap; align-items: center; gap: 11px; margin-bottom: 12px; }
 .author-mark { display: grid; place-items: center; flex: none; width: 38px; height: 38px; border-radius: 50%; background: var(--site-accent-soft); color: var(--site-accent-ink); font-family: var(--site-font-literary); font-size: 1.1rem; font-weight: 700; }
 .author-details { display: flex; flex-direction: column; gap: 1px; }
 .author-details strong { color: var(--site-text); font-size: .88rem; font-weight: 700; line-height: 1.4; }
 .author-details > span { color: var(--site-text-secondary); font-size: .82rem; line-height: 1.3; }
+.byline .repo-star {
+  margin-left: auto;
+  padding: 5px 10px;
+  border: 1px solid var(--site-border);
+  border-radius: var(--ifm-global-radius);
+  background: var(--site-accent-soft);
+  color: var(--site-accent-ink);
+  font-size: .82rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+.byline .repo-star:hover { border-color: var(--site-accent); }
+.byline .repo-star:focus-visible { outline: 2px solid var(--site-accent-ink); outline-offset: 2px; }
 .meta { display: flex; flex-wrap: wrap; gap: 6px 16px; color: var(--site-text-secondary); font-size: 0.82rem; margin-bottom: 12px; line-height: 1.6; font-variant-numeric: tabular-nums; }
 .meta-item { position: relative; white-space: nowrap; cursor: help; }
 .meta-icon { width: 1em; height: 1em; margin-right: 5px; vertical-align: -.15em; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
